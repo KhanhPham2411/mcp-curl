@@ -1,0 +1,29 @@
+{
+  "name": "@atom8n/mcp-curl",
+  "publishConfig": {
+    "access": "public"
+  },
+  "version": "1.0.0",
+  "bin": {
+    "mcp-curl-atom": "./lib/index.mjs"
+  },
+  "description": "A MCP server for making HTTP requests using curl-like functionality",
+  "main": "index.js",
+  "scripts": {
+    "prepare": "tsc && shx chmod +x ./lib/index.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "node-fetch": "^3.3.2",
+    "rimraf": "^6.0.1",
+    "spawn-rx": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/node-fetch": "^2.6.11",
+    "shx": "^0.3.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
